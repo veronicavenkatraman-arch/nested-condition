@@ -1,0 +1,26 @@
+print("============================================")
+print("          Welcome To Ride Builder!          ")
+print("============================================")
+print()
+print("step 1 : Pick your vehicle ")
+print(" 1 - Bike ")
+print(" 2 -  Car ")
+print()
+choice = int(input("Enter 1 or 2 : "))
+print()
+if choice == 1 :
+    #nested if-else - run only when choice is 1 
+    print("step 2 : Pick your bike type ")
+    print(" 1 - scooty ")
+    print(" 2 - mountain bike ")
+    print()
+    choice_2 = int(input("Enter 1 or 2 :"))
+    print()
+    if choice_2 == 1 :
+        print("=================================================")
+        print(")        best for : short road trips            )")
+        print("(   recommends : a trip to the park or beach    (")
+        print(")                Safe driving!                  )")
+        print("=================================================")
+    else :
+        print("")
